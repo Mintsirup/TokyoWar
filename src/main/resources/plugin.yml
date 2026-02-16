@@ -1,0 +1,28 @@
+name: TokyoWar
+version: 1.0
+main: com.tokyowar.TokyoWar
+api-version: 1.20
+
+commands:
+  gamecontinue:
+    description: 게임 이어하기
+  gamestart:
+    description: 게임 시작
+  메뉴:
+    description: 메인 메뉴
+  tpa:
+    description: 팀원에게 tpa 요청
+  팀:
+    description: 팀 관리
+  팀탈퇴:
+    description: 팀 탈퇴
+  팀목록:
+    description: 팀 목록
+  기지1:
+    description: 기지1 설정/이동
+  기지2:
+    description: 기지2 설정/이동
+  코어등록:
+    description: 코어 등록
+  국가창고:
+    description: 국가 창고
